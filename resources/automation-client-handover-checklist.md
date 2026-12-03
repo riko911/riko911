@@ -2,6 +2,8 @@
 
 **[Download the free 5-page printable PDF](https://github.com/riko911/riko911/blob/main/resources/automation-client-handover-checklist-5-page.pdf)** — no email, signup, or purchase required.
 
+**New free practical guide:** [What to do when a client’s n8n automation fails after handover — 15-minute response playbook](https://github.com/riko911/riko911/blob/main/resources/n8n-client-handover-failure-response-playbook.md). Includes fictional incident scenarios, safe retry decisions, and a copy-ready record.
+
 **An original, free, practical worksheet for n8n, AI agent and workflow consultants.**  
 No registration or purchase required. You can copy this checklist into your own client handover.
 
