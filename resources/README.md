@@ -8,6 +8,7 @@ Practical, free checklists for independent consultants delivering **n8n, Make, Z
 | --- | --- | --- |
 | A client automation is ready to hand over | [5-step client handover worksheet](automation-client-handover-checklist.md) | Owners, workflow inventory, recovery, change approvals and support boundaries |
 | You need something printable to send or review | [Free 5-page handover checklist (PDF)](automation-client-handover-checklist-5-page.pdf) | A short downloadable handover reference |
+| The client asks whether a request is included in support | [Free support-scope and change-request templates](automation-consultant-support-scope-change-request-templates.md) | Scope decision matrix, client email drafts and approval record |
 | The automation has failed since delivery | [15-minute n8n incident response playbook](n8n-client-handover-failure-response-playbook.md) | Safe triage, duplicate-action risk, three fictional examples and a copyable incident log |
 
 ### What to check before your next handover
