@@ -1,0 +1,34 @@
+# Free automation client handover resources
+
+Practical checklists and field notes for independent consultants delivering **n8n, Make, Zapier, CRM and AI-assisted workflows**.
+
+Automations can work perfectly on delivery day but still leave the client wondering: **who owns the next failure, who is allowed to retry a run, and what is included in ongoing support?**
+
+## Start free — no signup or purchase
+
+| When you need help with… | Open this free resource |
+| --- | --- |
+| A client is taking ownership of an automation | [5-step client handover worksheet](resources/automation-client-handover-checklist.md) |
+| A printable client delivery review | [5-page handover checklist PDF](resources/automation-client-handover-checklist-5-page.pdf) |
+| A workflow fails after handover | [15-minute n8n incident-response playbook](resources/n8n-client-handover-failure-response-playbook.md) |
+| An index of everything available | [Free resource library](resources/README.md) |
+
+The failure-response guide includes three **fictional** examples, an incident log you can copy, and an important practical warning: investigate downstream side effects before retrying a failed workflow. See the [official n8n execution documentation](https://docs.n8n.io/workflows/executions/all-executions/) for platform-specific retry behavior.
+
+## Optional: Remiqalto client operations journal
+
+[![Remiqalto — After delivery, stay organized. Real app preview with fictional demo data.](resources/remiqalto-media/cover-remiqalto-real-app-corrected-1280x720.png)](https://ashrafian834.gumroad.com/l/qzarlp?utm_source=github&utm_medium=profile_readme&utm_campaign=remiqalto_2026)
+
+**[Remiqalto v1.2 — Client Operations Journal & Automation Maintenance Kit](https://ashrafian834.gumroad.com/l/qzarlp?utm_source=github&utm_medium=profile_readme&utm_campaign=remiqalto_2026)** — **$29.99 one-time**.
+
+An **offline, manually updated HTML journal**, with editable client handover and support templates plus a 47-page English field manual. Record workflow inventories, incidents, change requests and retainer/support hours for your own records.
+
+**What it is not:** live n8n monitoring, a hosted SaaS platform, an AI-agent runner, cloud synchronization, or a password/API-token vault. Don't put sensitive customer data or credentials into its local browser storage.
+
+*Disclosure: the free resources above are created as part of this project, and Remiqalto is our own optional paid toolkit. The free materials work independently of any purchase. No client-case results, live-monitoring capabilities, sales counts or endorsements are claimed.*
+
+## Useful links
+
+- [All free handover resources](resources/README.md)
+- [Remiqalto product page](https://ashrafian834.gumroad.com/l/qzarlp)
+- [Official n8n docs](https://docs.n8n.io/)
