@@ -1,4 +1,6 @@
-# Free Automation Client Handover Checklist — 5 Steps
+# Free Automation Client Handover Checklist — 5 Steps 
+
+**[Download the free 5-page printable PDF](https://github.com/riko911/riko911/blob/main/resources/automation-client-handover-checklist-5-page.pdf)** — no email, signup, or purchase required.
 
 **An original, free, practical worksheet for n8n, AI agent and workflow consultants.**  
 No registration or purchase required. You can copy this checklist into your own client handover.
