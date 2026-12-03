@@ -125,7 +125,7 @@ Please report unexpected results through [agreed support channel].
 
 Use this for one request at a time:
 
-\`\`\`text
+```text
 REQUEST ID:
 CLIENT / BUSINESS OWNER:
 SUBMITTED AT / TIMEZONE:
@@ -141,7 +141,7 @@ APPROVED BY / DATE:
 DEPLOYMENT OWNER / DATE:
 ACCEPTANCE RESULT:
 FOLLOW-UP / SUPPORT IMPACT:
-\`\`\`
+```
 
 Never paste customer passwords, access tokens or full private records into a public template, unsecured local HTML journal or GitHub issue. Use the approved credential manager and your client's private issue/record system.
 
