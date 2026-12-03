@@ -10,6 +10,7 @@ Automations can work perfectly on delivery day but still leave the client wonder
 | --- | --- |
 | A client is taking ownership of an automation | [5-step client handover worksheet](resources/automation-client-handover-checklist.md) |
 | A printable client delivery review | [5-page handover checklist PDF](resources/automation-client-handover-checklist-5-page.pdf) |
+| A client asks for extra work after handover | [Free support-scope and change-request templates](resources/automation-consultant-support-scope-change-request-templates.md) |
 | A workflow fails after handover | [15-minute n8n incident-response playbook](resources/n8n-client-handover-failure-response-playbook.md) |
 | An index of everything available | [Free resource library](resources/README.md) |
 
