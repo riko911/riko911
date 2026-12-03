@@ -27,6 +27,12 @@ An **offline, manually updated HTML journal**, with editable client handover and
 
 *Disclosure: the free resources above are created as part of this project, and Remiqalto is our own optional paid toolkit. The free materials work independently of any purchase. No client-case results, live-monitoring capabilities, sales counts or endorsements are claimed.*
 
+## Appointment automation services
+
+Need help designing a booking or inquiry workflow for a service business? I offer an [AI receptionist and appointment automation service on Upwork](https://www.upwork.com/services/product/development-it-an-ai-receptionist-and-appointment-automation-system-2101334535871849280?ref=project_share), with the exact scope and package options described on its Project Catalog page.
+
+We can discuss your intake channel, calendar or CRM, API availability, and handoff requirements before implementation. Past personal n8n/PostgreSQL demonstration workflows are **synthetic test examples**, not a claim of completed paid-client deployments. Please use Upwork Messages for all pre-contract questions and keep payments on Upwork.
+
 ## Useful links
 
 - [All free handover resources](resources/README.md)
