@@ -58,6 +58,8 @@ This published video demonstrates a watch-face animation; it does not mean that 
 
 [Watch 9 seconds of original Lunar Halo watchface movement](https://github.com/riko911/riko911/blob/main/dialloom/videos/lunar-halo-custom-visual-design-9s.mp4)
 
+[**NEW — Custom watch-face design order guide (English / عربي)**](CUSTOM_WATCH_FACE_DESIGN.md) — choose 1 / 3 / 5 visual concept packages and send a qualified brief. Artwork only; not an APK.
+
 ## Want a visual design inspired by these styles?
 
 Custom artwork/concept packs: 1 concept US$9.99, 3 concepts US$25, 5 concepts US$39.99 (last confirmed variants; check checkout).
