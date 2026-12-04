@@ -22,6 +22,8 @@ The failure-response guide includes three **fictional** examples, an incident lo
 
 **[Remiqalto v1.2 — Client Operations Journal & Automation Maintenance Kit](https://ashrafian834.gumroad.com/l/qzarlp?utm_source=github&utm_medium=profile_readme&utm_campaign=remiqalto_2026)** — **$29.99 one-time**.
 
+**Launched on Product Hunt — December 4, 2026:** [View the Remiqalto launch and join the discussion](https://www.producthunt.com/posts/remiqalto). This is a public launch page, not a claim of votes, reviews or sales.
+
 An **offline, manually updated HTML journal**, with editable client handover and support templates plus a 47-page English field manual. Record workflow inventories, incidents, change requests and retainer/support hours for your own records.
 
 **What it is not:** live n8n monitoring, a hosted SaaS platform, an AI-agent runner, cloud synchronization, or a password/API-token vault. Don't put sensitive customer data or credentials into its local browser storage.
