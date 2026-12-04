@@ -13,7 +13,7 @@ Explore seven original design previews from DialLoom Studio. You can request a *
 | **See seven preview designs** | [Telegram visual gallery](https://t.me/DialLoomWatchFaces/10) |
 | **Explore designs interactively** | [DialLoom Studio Telegram bot](https://t.me/DialLoomStudioBot?start=faces) |
 | **Existing Lunar Halo Motion v2.0 APK listing** | [Product page](https://payhip.com/b/VFvjN?utm_source=github&utm_medium=portfolio&utm_campaign=dialloom_growth_dec2026) |
-| **Lunar Halo installation instructions** | [Free Arabic / English guide](https://t.me/DialLoomWatchFaces/19) |
+| **Lunar Halo installation instructions** | [Free illustrated-step English / Arabic guide (no APK)](guides/lunar-halo-wear-os-6-galaxy-watch7-installation.md) · [Original Telegram TXT](https://t.me/DialLoomWatchFaces/19) |
 
 ## Custom visual-design packages
 
