@@ -9,6 +9,7 @@ Explore seven original design previews from DialLoom Studio. You can request a *
 | What you're looking for | Link |
 |---|---|
 | **Custom design request** — 1 / 3 / 5 visual concepts | [See the design packages on Payhip](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=portfolio&utm_campaign=dialloom_growth_dec2026) |
+| **Alternative custom-design commissions** | [View the three existing Ko-fi commission options](https://ko-fi.com/dialloomstudio/commissions) |
 | **See seven preview designs** | [Telegram visual gallery](https://t.me/DialLoomWatchFaces/10) |
 | **Explore designs interactively** | [DialLoom Studio Telegram bot](https://t.me/DialLoomStudioBot?start=faces) |
 | **Existing Lunar Halo Motion v2.0 APK listing** | [Product page](https://payhip.com/b/VFvjN?utm_source=github&utm_medium=portfolio&utm_campaign=dialloom_growth_dec2026) |
@@ -59,6 +60,7 @@ We welcome design feedback and legitimate editorial/review inquiries. Pick your 
 - [المعرض — صور الواجهات السبع](https://t.me/DialLoomWatchFaces/10)
 - [البوت — DialLoom Studio](https://t.me/DialLoomStudioBot?start=faces)
 - [باقات تصميم واجهة مخصصة](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=portfolio&utm_campaign=dialloom_growth_dec2026)
+- [بديل لطلب التصميم المخصص على Ko-fi](https://ko-fi.com/dialloomstudio/commissions)
 - [دليل تثبيت Lunar Halo المجاني](https://t.me/DialLoomWatchFaces/19)
 
 ---
