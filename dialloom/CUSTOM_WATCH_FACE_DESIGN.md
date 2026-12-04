@@ -29,7 +29,7 @@
 4. **Format:** your intended round canvas dimensions and whether you want a social preview, a flat concept PNG or an additional source-file quote. Exact editable/source format is subject to a separate agreement.
 5. **Licensing and scope:** personal or commercial use, any exclusivity, number of directions, timeline, and any desired revision terms. Commercial rights and editable source must be **agreed explicitly before work**, not assumed from a preview.
 
-**Copy-and-send your request** to the [DialLoom Studio bot](https://t.me/DialLoomStudioBot?start=faces). After opening the bot, send `/custom` to see the current packages; share the brief above only if you want a personalized scope discussion. **Don't send passwords, pairing codes, order identifiers, payment details or sensitive data to the bot.**
+**Send a free design enquiry in Telegram:** open the [DialLoom Studio bot](https://t.me/DialLoomStudioBot?start=faces), type `/request`, read the privacy and service notice, then **if you agree** send `/sendbrief` followed by a 20–500-character description of your desired original visual concept. It is delivered privately to the verified channel creator, who can reply in the same bot chat. It does **not** create an order, reserve a delivery date, collect payment, transfer artwork rights or promise a working APK. You can still use `/custom` to see the existing paid artwork packages and Payhip/Ko-fi listings. **Do not send passwords, pairing codes, personal identifiers, payment details, confidential client files or other sensitive information.**
 
 ### For creative agencies & watch-face publishers
 
@@ -57,7 +57,7 @@ This page is **not** an offer to produce an approved app, implement WFF, compile
 
 **تنبيه مهم:** الباقات دي **رسومات وأفكار PNG فقط، مش تطبيق أو APK قابل للتثبيت**. مش بنوعد بخصائص شغالة على الساعة مثل الخطوات أو AOD لمجرد ظهورها في صورة. الواجهات الجديدة الموجودة في المعرض لسه مش مطروحة كإصدارات APK معتمدة.
 
-للاستفسار افتح [**بوت DialLoom Studio**](https://t.me/DialLoomStudioBot?start=faces) وابعت الأمر `/custom`. راجع السعر وشروط التسليم في صفحة الدفع قبل الشراء. ما تبعتش للبوت أي بيانات سرية أو معلومات دفع.
+**لطلب فكرة تصميم مجانًا قبل الشراء:** افتح [**بوت DialLoom Studio**](https://t.me/DialLoomStudioBot?start=faces)، وابعت `/request` عشان تقرأ تفاصيل الخصوصية. لو موافق، ابعت `/sendbrief` وبعده وصف واضح لفكرتك من 20 إلى 500 حرف. الطلب هيوصل **بشكل خاص** لصاحب القناة، وممكن يرد عليك في نفس المحادثة. ده **استفسار فقط، مش طلب شراء أو ميعاد تسليم مؤكد**، والباقات رسومات مش APK. لو عايز تشوف الأسعار ابعت `/custom`، وراجع الشروط على Payhip أو Ko-fi قبل الدفع. متبعتش بيانات دفع أو كلمات سر أو معلومات خاصة.
 
 ---
 
