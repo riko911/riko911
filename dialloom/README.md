@@ -8,6 +8,7 @@ Explore seven original design previews from DialLoom Studio. You can request a *
 
 | What you're looking for | Link |
 |---|---|
+| **Which custom artwork package is right for me?** | [**EN/AR guide: prices, brief and ordering**](CUSTOM_WATCH_FACE_DESIGN.md) |
 | **Custom design request** — 1 / 3 / 5 visual concepts | [See the design packages on Payhip](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=portfolio&utm_campaign=dialloom_growth_dec2026) |
 | **Alternative custom-design commissions** | [View the three existing Ko-fi commission options](https://ko-fi.com/dialloomstudio/commissions) |
 | **See seven preview designs** | [Telegram visual gallery](https://t.me/DialLoomWatchFaces/10) |
