@@ -1,27 +1,67 @@
-# DialLoom Studio — Visual Watch Face Gallery
+# DialLoom Studio — Seven Original Watch Face Design Previews
 
-Explore the creative directions below. **These are artwork previews**; a pictured design is not a promise of an installable product.
+**All 7 preview images below are sourced from DialLoom's owner-approved local gallery files, optimized for fast loading and hosted in the existing user-owned public GitHub repository.** They show artwork and earlier QA captures; they do **not** prove the latest APKs are published or ready for sale.
 
-## Neon Doodle
-![Neon Doodle pink neon watch face preview](https://static.metricool.com/common/202611/8133920-mtr_2182205601170852861.png)
+**السبع صور أصلية من المعرض المعتمد للمشروع.** الصور للعرض فقط، ومش معناها إن أحدث نسخ الـAPK جاهزة للتثبيت أو البيع.
 
-## Earth Horizon
-![Earth Horizon space-inspired watch face preview](https://static.metricool.com/common/202611/8133920-mtr_9774816629351996889.png)
+[Custom visual-design packages on Payhip](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=gallery&utm_campaign=dialloom_7_real_previews) · [Alternative Ko-fi commissions](https://ko-fi.com/dialloomstudio/commissions) · [Telegram gallery and bot](https://t.me/DialLoomStudioBot?start=faces)
 
 ## Lunar Halo
-![Lunar Halo glowing moon-halo watch face preview](https://static.metricool.com/common/202611/8133920-mtr_5460935183176727658.png)
+
+![Lunar Halo original watch face visual preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/lunar-halo.webp)
+
+Moon halo and stars — original on-watch clean design preview — هالة القمر والنجوم
+
+## Earth Night White
+
+![Earth Night White original watch face visual preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/earth-night-white.webp)
+
+Earth at night and analog hands — real watch preview — الأرض ليلًا والعقارب
+
+## Earth Arc Blue
+
+![Earth Arc Blue original watch face visual preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/earth-arc-blue.webp)
+
+Blue Earth with minute arc — الأرض وحلقة الدقائق
+
+## Neon Doodle
+
+![Neon Doodle original watch face visual preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/neon-doodle.webp)
+
+Bright, playful pink clock — ساعة وردية مرسومة
 
 ## Celestial Gold
-![Celestial Gold classic watch face preview](https://static.metricool.com/common/202611/8133920-mtr_5160415977518275362.png)
 
-## See all seven
+![Celestial Gold original watch face visual preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/celestial-gold.webp)
 
-Our original complete seven-design Telegram photo album also includes Neon Headset, Earth Arc Blue and Earth Night White:
+Intricate vintage celestial gold dial — ساعة ذهبية كلاسيكية
 
-- [**Full seven-design photo album**](https://t.me/DialLoomWatchFaces/10)
-- [**Interactive Telegram catalog**](https://t.me/DialLoomStudioBot?start=faces)
-- [**Order a custom visual concept**](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=gallery&utm_campaign=dialloom_growth_dec2026)
+## Neon Headset
 
-**Reminder:** Custom visual concept orders are artwork/creative-design packages, not downloadable APK watch faces. Current store availability and prices should be checked before ordering.
+![Neon Headset original watch face visual preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/neon-headset.webp)
 
-[Back to the main DialLoom portfolio](README.md)
+Neon headset, bold digital clock — سماعة نيوون وساعة رقمية
+
+## Earth Horizon
+
+![Earth Horizon original watch face visual preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/earth-horizon.webp)
+
+Sunrise above the planet and digital clock — شروق الشمس فوق الأرض
+
+## Actual motion video
+
+[Watch 9 seconds of original Lunar Halo watchface movement](https://github.com/riko911/riko911/blob/main/dialloom/videos/lunar-halo-custom-visual-design-9s.mp4)
+
+## Want a visual design inspired by these styles?
+
+Custom artwork/concept packs: 1 concept US$9.99, 3 concepts US$25, 5 concepts US$39.99 (last confirmed variants; check checkout).
+
+[Order original **visual-design concepts** on Payhip](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=gallery&utm_campaign=dialloom_7_real_previews)
+
+*These custom-design packs provide graphics/artwork, **NOT** an installable APK. The newest seven Watch Face Format 2 production bundles remain under testing and have not been approved for retail.*
+
+*باقة التصميم عبارة عن رسومات وأفكار فقط، **مش APK**. والنسخ الجديدة من واجهات الساعة لسه في اختبارات الإصدار.*
+
+[Lunar Halo Motion v2.0 existing separate download listing](https://payhip.com/b/VFvjN) · [Free English/Arabic installation guide](https://t.me/DialLoomWatchFaces/19) · [Back to the overview](README.md)
+
+Official Telegram seven-photo album: https://t.me/DialLoomWatchFaces/10
