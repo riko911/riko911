@@ -1,5 +1,8 @@
 # Free Automation Client Handover Resources
 
+
+**See the actual app:** [Watch the short Remiqalto demonstration (36 seconds)](remiqalto-media/Remiqalto_Real_App_Demo_36s_20261204.mp4) — original caption-led tour from the retail app using fictional demo records. It is an offline manual journal, not automatic monitoring.
+
 Practical, free checklists for independent consultants delivering **n8n, Make, Zapier and other client automations**. Everything linked here is available to read and use without an email address, account, or purchase.
 
 ## Start with the free materials
