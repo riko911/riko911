@@ -27,6 +27,14 @@ The *custom visual-design package* is a design/artwork service: it **does not in
 
 [**View the visual gallery: watch-face photos**](GALLERY.md)
 
+## First Facebook Reel — original watch motion (published 4 December 2026)
+
+[**Watch the published 9-second Lunar Halo Reel on Facebook**](https://facebook.com/reel/1078425338547987) · [Local original MP4](https://github.com/riko911/riko911/blob/main/dialloom/videos/lunar-halo-custom-visual-design-9s.mp4)
+
+This is a real animation preview of the previously released Lunar Halo design, **not** proof that the six newer preview APKs are available. Sales, prices, and delivery are handled by the linked Payhip / Ko-fi listings.
+
+**بالفيديو:** [شاهد الحركة الأصلية للواجهة على فيسبوك](https://facebook.com/reel/1078425338547987). أحدث الواجهات لسه معاينات مش نسخ APK معتمدة للبيع.
+
 ## Original on-watch motion video
 
 [**Watch the 9-second Lunar Halo movement demo (MP4)**](https://github.com/riko911/riko911/blob/main/dialloom/videos/lunar-halo-custom-visual-design-9s.mp4)
