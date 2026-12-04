@@ -24,6 +24,8 @@ Prices are the last verified store variants from November 2026. Please check the
 
 The *custom visual-design package* is a design/artwork service: it **does not include a ready-to-install APK** or an automatic Galaxy Watch installation.
 
+[**View the visual gallery: watch-face photos**](GALLERY.md)
+
 ## Seven design previews
 
 | Design | Direction |
