@@ -62,6 +62,6 @@ Custom artwork/concept packs: 1 concept US$9.99, 3 concepts US$25, 5 concepts US
 
 *باقة التصميم عبارة عن رسومات وأفكار فقط، **مش APK**. والنسخ الجديدة من واجهات الساعة لسه في اختبارات الإصدار.*
 
-[Lunar Halo Motion v2.0 existing separate download listing](https://payhip.com/b/VFvjN) · [Free English/Arabic installation guide](https://t.me/DialLoomWatchFaces/19) · [Back to the overview](README.md)
+[**Free English + Arabic Galaxy Watch 7 Wear OS 6 APK installation guide**](guides/lunar-halo-wear-os-6-galaxy-watch7-installation.md) · [Lunar Halo Motion v2.0 existing separate download listing](https://payhip.com/b/VFvjN) · [Free English/Arabic installation guide](https://t.me/DialLoomWatchFaces/19) · [Back to the overview](README.md)
 
 Official Telegram seven-photo album: https://t.me/DialLoomWatchFaces/10
