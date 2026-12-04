@@ -48,6 +48,12 @@ Neon headset, bold digital clock — سماعة نيوون وساعة رقمية
 
 Sunrise above the planet and digital clock — شروق الشمس فوق الأرض
 
+## Published watch-face movement Reel
+
+[**Watch the original 9-second Lunar Halo motion on Facebook — published 4 Dec 2026**](https://facebook.com/reel/1078425338547987)
+
+This published video demonstrates a watch-face animation; it does not mean that newer QA preview packages are ready for sale. — فيديو حقيقي لحركة الواجهة، مش إعلان إن نسخ الاختبار جاهزة للتثبيت.
+
 ## Actual motion video
 
 [Watch 9 seconds of original Lunar Halo watchface movement](https://github.com/riko911/riko911/blob/main/dialloom/videos/lunar-halo-custom-visual-design-9s.mp4)
