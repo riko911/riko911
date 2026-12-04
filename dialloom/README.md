@@ -26,6 +26,12 @@ The *custom visual-design package* is a design/artwork service: it **does not in
 
 [**View the visual gallery: watch-face photos**](GALLERY.md)
 
+## Original on-watch motion video
+
+[**Watch the 9-second Lunar Halo movement demo (MP4)**](https://github.com/riko911/riko911/blob/main/dialloom/videos/lunar-halo-custom-visual-design-9s.mp4)
+
+This video uses an actual captured moving watch-face design. It demonstrates the visual style; the linked custom-design packages are **artwork commissions, not installable watch-face APKs**.
+
 ## Seven design previews
 
 | Design | Direction |
