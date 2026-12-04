@@ -20,6 +20,22 @@ The existing Lunar Halo Motion 60 Stars v2.0 product ZIP was verified against an
 
 The verified target is **Samsung Galaxy Watch 7 running Wear OS 6**. Other watches and Wear OS versions are **not guaranteed**. This is a **manual ADB sideload**, not a one-tap Google Play Store installation.
 
+### Optional free Windows guided installer
+
+For buyers who prefer fewer manual commands, DialLoom offers an **open-source PowerShell helper**:
+
+[**View and download the Lunar Halo Windows installation helper**](../tools/Install-DialLoom-LunarHalo-Windows-V2.ps1)
+
+This helper is **not the paid APK**, doesn't download a watch face, and doesn't replace the original Payhip checkout. It validates the **SHA-256 of the approved v2.0 APK** before any ADB pairing, connects only to your specified Galaxy Watch, and asks you to type \`INSTALL\` before changing your watch. Pairing information and the one-time code stay on your own PC. No personal purchase credentials are required.
+
+Save the raw \`.ps1\` file beside the APK you extracted from the legitimately purchased ZIP. Inspect the readable source first. In PowerShell, from that folder, run:
+
+\`\`\`powershell
+powershell.exe -NoProfile -File .\Install-DialLoom-LunarHalo-Windows-V2.ps1
+\`\`\`
+
+Use an existing installation of **official Google ADB Platform Tools**. You'll still need to enable Wireless debugging, read your watch's pairing and connection ports, and enter the pairing code privately. The helper can't guarantee installation on any other watch model or OS version. Do not run scripts from unknown download sources. If you prefer manual installation, follow the steps below.
+
 ### Installation on Windows
 
 1. After legitimately purchasing the product, download your ZIP from your Payhip receipt/library, then **extract it** to a folder on your Windows computer.
@@ -67,6 +83,18 @@ Official references: [Google — Debug Wear OS over Wi-Fi](https://developer.and
 ### المنتج والتوافق
 
 ملف ZIP القديم اتراجع من مكتبة مشتري على Payhip بتاريخ **21 نوفمبر 2026**، وكان فيه ملف APK ودليل EN/AR وترخيص الخط. التثبيت مُختبر للـ**Galaxy Watch 7 بنظام Wear OS 6**؛ مش مضمون لباقي الإصدارات. **التثبيت يدوي بـADB**، ومش عن طريق ضغطة واحدة من Google Play.
+
+### مساعد تثبيت ويندوز مجاني (اختياري)
+
+لو بتفضل تعليمات تفاعلية بدل كتابة كل أوامر ADB بإيدك، نزّل [**مساعد Lunar Halo لويندوز بصيغة PowerShell**](../tools/Install-DialLoom-LunarHalo-Windows-V2.ps1). الملف **مش فيه APK المدفوع** ومش بيحمل واجهة الساعة؛ لازم تكون اشتريت المنتج ونزلت ملفه الأصلي. المساعد بيتأكد من بصمة SHA-256 للـAPK، وبيطلب موافقة صريحة بكلمة `INSTALL` قبل التثبيت على ساعتك. كود الاقتران بتدخله على جهازك أنت فقط. راجع الكود قبل تشغيله، واحتفظ ببيانات ساعتك خاصة.
+
+حط سكريبت `.ps1` بجانب الـAPK بعد فك الضغط، وشغّله من PowerShell باستخدام الأمر:
+
+```powershell
+powershell.exe -NoProfile -File .\Install-DialLoom-LunarHalo-Windows-V2.ps1
+```
+
+لسه محتاج أدوات ADB الأصلية من Google وتفعيل Wireless debugging وعمل اقتران لساعتك. ولو عايز تعمل كل خطوة يدويًا، كمل الخطوات الآتية.
 
 ### خطوات التثبيت
 
