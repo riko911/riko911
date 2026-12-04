@@ -1,0 +1,64 @@
+# Commission an original smartwatch dial / watch-face visual concept
+## DialLoom Studio — personalized artwork for Galaxy Watch, Wear OS & creative teams
+
+**Need a distinctive-looking watch-face concept, but not an app build?** DialLoom Studio takes design briefs for original circular digital and analog dial artwork: cosmic, night-Earth, modern neon, premium gold, minimalist, or a new custom style.
+
+[**See all seven original design references**](GALLERY.md) · [**Watch an actual Lunar Halo motion demo**](https://facebook.com/reel/1078425338547987)
+
+> **Important:** These commissions are for **visual artwork and PNG design concepts, NOT installable APK/AAB files**. They do not include a Play Store listing, guaranteed device compatibility, programming, working complications, animations or AOD functionality unless a different signed scope explicitly provides them. The seven portfolio previews are examples of art direction, not a promise that new experimental watch faces are retail-ready.
+
+## Choose a visual concept package
+
+| Package | Previously verified price (USD) | Best for |
+|---|---:|---|
+| **1 original visual concept** | **$9.99** | Trying one personal dial style |
+| **3 original visual concepts** | **$25** | Exploring multiple colorways or different directions |
+| **5 original visual concepts** | **$39.99** | A wider creative exploration or presentation |
+
+[**Order the existing 1 / 3 / 5-concept packages through Payhip**](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=order_brief&utm_campaign=dialloom_visual_design_dec2026)
+
+[**Alternative: browse existing Ko-fi commission options**](https://ko-fi.com/dialloomstudio/commissions)
+
+*These are the most recently verified variants, not a real-time quote. Check the seller checkout page for current pricing, files, revisions, delivery terms, taxes and payment eligibility before paying. The two platforms process payments separately; do not pay twice.*
+
+## Give us a good brief — five pieces of information
+
+1. **Use case:** personal watch-face artwork, concept pitch, product mock-up, or commercial creative brief. If you need a functioning app, say so **before ordering**—the current visual packages do not provide one.
+2. **Style:** one or two references, plus desired theme (space, neon, premium analog, sporty, clean/minimal, or something new). References are inspiration only; no third-party trademark or protected artwork reproduction.
+3. **Colors and text:** preferred palette, display labels, language (English/Arabic), and analog/digital visual appearance. The fonts/language shown in a concept are visual artwork, not proof of a running localization feature.
+4. **Format:** your intended round canvas dimensions and whether you want a social preview, a flat concept PNG or an additional source-file quote. Exact editable/source format is subject to a separate agreement.
+5. **Licensing and scope:** personal or commercial use, any exclusivity, number of directions, timeline, and any desired revision terms. Commercial rights and editable source must be **agreed explicitly before work**, not assumed from a preview.
+
+**Copy-and-send your request** to the [DialLoom Studio bot](https://t.me/DialLoomStudioBot?start=faces). After opening the bot, send `/custom` to see the current packages; share the brief above only if you want a personalized scope discussion. **Don't send passwords, pairing codes, order identifiers, payment details or sensitive data to the bot.**
+
+### For creative agencies & watch-face publishers
+
+We can discuss a small **paid artwork-only pilot** for fresh dial concepts, graphical design directions, colorways and launch graphics. A pilot should specify what files you receive, design approval, revisions, credits, ownership/licensing terms, exclusivity if requested and payment milestones.
+
+This page is **not** an offer to produce an approved app, implement WFF, compile a signed APK, or assign existing DialLoom intellectual property. Those matters would require a separate contract and readiness verification. Existing art shown on GitHub is not blanket-licensed for commercial reuse.
+
+[**See the accurate press/creative portfolio**](PRESS_KIT.md) · [**Message the Telegram bot and select /custom**](https://t.me/DialLoomStudioBot?start=faces)
+
+---
+
+## عربي — اطلب فكرة تصميم واجهة ساعة مخصصة
+
+عايز شكل واجهة ساعة مميز ليك أو لمشروعك؟ بنقدم **تصميمات بصرية أصلية** لواجهات ساعات دائرية: كواكب، نيوون، أنالوج كلاسيكي، ذهبي، أو ستايل جديد حسب فكرتك.
+
+| الباقة | السعر السابق بالدولار |
+|---|---:|
+| فكرة تصميم واحدة | **$9.99** |
+| 3 أفكار تصميم | **$25** |
+| 5 أفكار تصميم | **$39.99** |
+
+[**اطلب من Payhip**](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=order_brief&utm_campaign=dialloom_visual_design_dec2026) · [**أو شوف باقات Ko-fi**](https://ko-fi.com/dialloomstudio/commissions) · [**شوف الصور السبع**](GALLERY.md)
+
+**قبل الطلب** ابعت فكرة مختصرة فيها: نوع الشكل، الألوان، إنجليزي ولا عربي، مقاس الصورة، المطلوب للاستخدام الشخصي ولا التجاري، وهل محتاج ملفات قابلة للتعديل. المصادر القابلة للتعديل والحقوق التجارية ونطاق التعديلات محتاجين اتفاق واضح قبل التنفيذ.
+
+**تنبيه مهم:** الباقات دي **رسومات وأفكار PNG فقط، مش تطبيق أو APK قابل للتثبيت**. مش بنوعد بخصائص شغالة على الساعة مثل الخطوات أو AOD لمجرد ظهورها في صورة. الواجهات الجديدة الموجودة في المعرض لسه مش مطروحة كإصدارات APK معتمدة.
+
+للاستفسار افتح [**بوت DialLoom Studio**](https://t.me/DialLoomStudioBot?start=faces) وابعت الأمر `/custom`. راجع السعر وشروط التسليم في صفحة الدفع قبل الشراء. ما تبعتش للبوت أي بيانات سرية أو معلومات دفع.
+
+---
+
+**Studio:** DialLoom Studio, independent creator. Samsung, Galaxy Watch and Wear OS are trademarks of their owners; no affiliation or endorsement is implied. [Back to portfolio](README.md).
