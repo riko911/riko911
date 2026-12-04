@@ -57,6 +57,10 @@ This video uses an actual captured moving watch-face design. It demonstrates the
 
 The **six newest watch-face builds and newest QA variants are previews, not currently approved retail APK downloads**. Their exact production releases and compatibility remain subject to runtime and hardware testing.
 
+## For editors, reviewers and Wear OS communities
+
+[**Press / creator showcase kit**](PRESS_KIT.md) — seven real design images, the publicly published 9-second Reel, a factual product-status checklist, and bilingual independent installation references. Editorial inquiries are welcome; there are **no newly released WFF2 APK claims**.
+
 ## Are you a creator, reviewer or watch-face fan?
 
 We welcome design feedback and legitimate editorial/review inquiries. Pick your favorite preview in the [public gallery](https://t.me/DialLoomWatchFaces/10) or open the [bot](https://t.me/DialLoomStudioBot?start=faces).
