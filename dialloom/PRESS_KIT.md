@@ -30,6 +30,10 @@ These previews are public portfolio **illustrations**, not proof of retail insta
 | Neon Headset — bright headset neon digital visual | [Preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/neon-headset.webp) |
 | Earth Horizon — sunlit orbital perspective | [Preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/earth-horizon.webp) |
 
+## Professional artwork collaboration / agency briefs
+
+[**Commission a new visual-only watch-face concept or discuss a separate agency brief**](CUSTOM_WATCH_FACE_DESIGN.md) — English/Arabic service description, previous 1/3/5 design package pricing, intended source-file and licensing questions, and direct existing Payhip/Ko-fi checkout links. **Not** an offer of untested WFF2 APK builds or automatic commercial-rights transfer.
+
 ## Suggested factual editorial angle
 
 **“How an independent watch-face artist combines cosmic visuals, bilingual buyer instructions and a real on-watch motion demo — without pretending that unfinished Wear OS faces are already available to buy.”**
