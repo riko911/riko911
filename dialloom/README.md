@@ -1,0 +1,58 @@
+# DialLoom Studio — Custom Wear OS Watch Face Designs
+
+**Galaxy Watch-inspired visual concepts, cosmic motion and neon dials.**
+
+Explore seven original design previews from DialLoom Studio. You can request a **custom visual watch-face concept** or browse the existing Lunar Halo product page. This is an independent creative portfolio, not an official Samsung or Google storefront.
+
+## Start here
+
+| What you're looking for | Link |
+|---|---|
+| **Custom design request** — 1 / 3 / 5 visual concepts | [See the design packages on Payhip](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=portfolio&utm_campaign=dialloom_growth_dec2026) |
+| **See seven preview designs** | [Telegram visual gallery](https://t.me/DialLoomWatchFaces/10) |
+| **Explore designs interactively** | [DialLoom Studio Telegram bot](https://t.me/DialLoomStudioBot?start=faces) |
+| **Existing Lunar Halo Motion v2.0 APK listing** | [Product page](https://payhip.com/b/VFvjN?utm_source=github&utm_medium=portfolio&utm_campaign=dialloom_growth_dec2026) |
+| **Lunar Halo installation instructions** | [Free Arabic / English guide](https://t.me/DialLoomWatchFaces/19) |
+
+## Custom visual-design packages
+
+- **1 design concept:** US$9.99
+- **3 design concepts:** US$25
+- **5 design concepts:** US$39.99
+
+Prices are the last verified store variants from November 2026. Please check the actual checkout before ordering, as prices, payment eligibility and availability can change.
+
+The *custom visual-design package* is a design/artwork service: it **does not include a ready-to-install APK** or an automatic Galaxy Watch installation.
+
+## Seven design previews
+
+| Design | Direction |
+|---|---|
+| Lunar Halo | Moon halo and stars |
+| Neon Headset | Neon / digital |
+| Neon Doodle | Playful pink neon |
+| Earth Horizon | Sunrise and Earth |
+| Earth Arc Blue | Earth, activity style and minute ring |
+| Earth Night White | Rotating Earth |
+| Celestial Gold | Elegant classic analog |
+
+[**Open the seven-design image album**](https://t.me/DialLoomWatchFaces/10).
+
+The **six newest watch-face builds and newest QA variants are previews, not currently approved retail APK downloads**. Their exact production releases and compatibility remain subject to runtime and hardware testing.
+
+## Are you a creator, reviewer or watch-face fan?
+
+We welcome design feedback and legitimate editorial/review inquiries. Pick your favorite preview in the [public gallery](https://t.me/DialLoomWatchFaces/10) or open the [bot](https://t.me/DialLoomStudioBot?start=faces).
+
+### العربية
+
+**DialLoom Studio** — تصميمات بصرية مخصصة لواجهات ساعات Galaxy Watch وWear OS. عندنا سبع معاينات تقدر تشوفهم مجاناً، وباقات تصميم بصري حسب الطلب. **الباقات البصرية مش APK قابل للتثبيت**. منتج Lunar Halo Motion القديم معروض بشكل منفصل، ودليل تثبيته بالعربي والإنجليزي متاح مجاناً.
+
+- [المعرض — صور الواجهات السبع](https://t.me/DialLoomWatchFaces/10)
+- [البوت — DialLoom Studio](https://t.me/DialLoomStudioBot?start=faces)
+- [باقات تصميم واجهة مخصصة](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=portfolio&utm_campaign=dialloom_growth_dec2026)
+- [دليل تثبيت Lunar Halo المجاني](https://t.me/DialLoomWatchFaces/19)
+
+---
+
+**Transparency:** This page makes no claim that all seven watch-face APKs are available for sale. It does not process payments. Product listings, current price and checkout conditions are managed by their respective platforms.
