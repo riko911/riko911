@@ -26,6 +26,8 @@ The failure-response guide includes three **fictional** examples, an incident lo
 
 An **offline, manually updated HTML journal**, with editable client handover and support templates plus a 47-page English field manual. Record workflow inventories, incidents, change requests and retainer/support hours for your own records.
 
+**[Watch the 36-second real-app demo](resources/remiqalto-media/Remiqalto_Real_App_Demo_36s_20261204.mp4)** — a captioned walkthrough using fictional practice data, not live monitoring or a customer case study.
+
 **What it is not:** live n8n monitoring, a hosted SaaS platform, an AI-agent runner, cloud synchronization, or a password/API-token vault. Don't put sensitive customer data or credentials into its local browser storage.
 
 *Disclosure: the free resources above are created as part of this project, and Remiqalto is our own optional paid toolkit. The free materials work independently of any purchase. No client-case results, live-monitoring capabilities, sales counts or endorsements are claimed.*
