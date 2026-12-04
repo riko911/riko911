@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:02,962
+After handover, the client asks:
+
+2
+00:00:02,962 --> 00:00:05,588
+What changed, and what am I paying for?
+
+3
+00:00:05,588 --> 00:00:08,816
+A raw spreadsheet has the rows.
+
+4
+00:00:08,816 --> 00:00:11,678
+But your client needs a summary they can actually read.
+
+5
+00:00:11,678 --> 00:00:15,765
+Remiqalto version one point three makes a client-specific PDF draft
+
+6
+00:00:15,765 --> 00:00:19,390
+from the incidents and changes you enter.
+
+7
+00:00:19,390 --> 00:00:23,659
+Choose the dates. Add an invoice reference.
+
+8
+00:00:23,659 --> 00:00:27,444
+Keep estimated effort separate from monthly support hours.
+
+9
+00:00:27,444 --> 00:00:32,403
+Need calculations? Export that client's history as CSV.
+
+10
+00:00:32,403 --> 00:00:36,801
+No cloud account. No live monitoring.
+
+11
+00:00:36,801 --> 00:00:41,513
+See the real example saved in Chrome using fictional records.
+
+12
+00:00:41,513 --> 00:00:45,691
+Remiqalto. Twenty nine ninety nine, one time.
+
