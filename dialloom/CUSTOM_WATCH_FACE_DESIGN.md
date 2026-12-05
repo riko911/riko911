@@ -5,6 +5,10 @@
 
 [**See all seven original design references**](GALLERY.md) · [**Watch an actual Lunar Halo motion demo**](https://facebook.com/reel/1078425338547987)
 
+**Published artwork portfolios:** [Behance — five dial concepts](https://www.behance.net/gallery/259523157/DialLoom-Studio-Five-Smartwatch-Dial-Concepts) · [Pinterest — five original dial artworks](https://www.pinterest.com/mohaammedashraf/original-smartwatch-dial-art-dialloom-studio/).
+
+**Looking for a working watch face instead of commissioned artwork?** The separate [Lunar Halo Motion v2.0 listing on Payhip](https://payhip.com/b/VFvjN) shows **$2.49** and a signed APK with bilingual manual ADB installation instructions for Galaxy Watch 7 / Wear OS 6. It is not a Google Play download. Other experimental faces are not currently offered as installable releases.
+
 > **Important:** These commissions are for **visual artwork and PNG design concepts, NOT installable APK/AAB files**. They do not include a Play Store listing, guaranteed device compatibility, programming, working complications, animations or AOD functionality unless a different signed scope explicitly provides them. The seven portfolio previews are examples of art direction, not a promise that new experimental watch faces are retail-ready.
 
 ## Choose a visual concept package
