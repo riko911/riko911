@@ -46,3 +46,11 @@ We can discuss your intake channel, calendar or CRM, API availability, and hando
 - [All free handover resources](resources/README.md)
 - [Remiqalto product page](https://ashrafian834.gumroad.com/l/qzarlp)
 - [Official n8n docs](https://docs.n8n.io/)
+
+## Separate creative portfolio — DialLoom Studio
+
+[![Lunar Halo — original DialLoom smartwatch dial artwork preview](dialloom/images/lunar-halo.webp)](dialloom/GALLERY.md)
+
+I also design original **smartwatch dial artwork** through [DialLoom Studio](dialloom/README.md). Browse the [original visual gallery](dialloom/GALLERY.md) or see the [English/Arabic custom-design brief and package guide](dialloom/CUSTOM_WATCH_FACE_DESIGN.md).
+
+*These custom design packages are **visual artwork**, not installable watch-face APKs. The newer experimental WFF2 builds are not approved for retail release. An existing older Lunar Halo Motion v2.0 manual-install product is listed separately in the DialLoom portfolio.*
