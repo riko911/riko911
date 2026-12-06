@@ -6,6 +6,8 @@
 
 The PDF above was created using the application’s **Print / Save as PDF** button in desktop Chrome during internal acceptance testing on December 4, 2026. It is not a graphic mockup or an independently audited report. It is the exact downloaded output of that documented fictional test.
 
+[**Watch the new 50-second narrated v1.3 demo on YouTube**](https://www.youtube.com/watch?v=_3zcqixmdVE) — real app and fictional client PDF, with English narration.
+
 ## The real-world problem this format addresses
 
 An independent automation consultant delivers an n8n or Make workflow. Weeks later, a client asks: “What did we change, what went wrong, what was approved, and what does this support invoice cover?”
