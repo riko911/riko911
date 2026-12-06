@@ -79,6 +79,8 @@ This is a simplified illustration of the recorded information, **not a verbatim 
 
 ## Preview the real interface
 
+[**Watch the new 50-second narrated v1.3 demo on YouTube**](https://www.youtube.com/watch?v=_3zcqixmdVE) — real app and fictional client PDF, with English narration.
+
 [**Watch an earlier genuine 36-second visual walkthrough of Remiqalto**](remiqalto-media/Remiqalto_Real_App_Demo_36s_20261204.mp4) (real product interface, fictional demo data).
 
 If you want useful materials without buying anything, start with the [free 5-step handover worksheet](automation-client-handover-checklist.md) or the [free 15-minute n8n incident-response guide](n8n-client-handover-failure-response-playbook.md).
