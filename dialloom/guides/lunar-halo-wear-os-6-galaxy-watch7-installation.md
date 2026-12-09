@@ -1,4 +1,4 @@
-# Install Lunar Halo Motion v2.0 on Galaxy Watch 7 (Wear OS 6) — English + عربي
+# Install Lunar Halo Motion v2.0 on Wear OS 6 — English + عربي
 
 **Free official DialLoom Studio buyer quick-start guide.** This is for the **existing Lunar Halo Motion 60 Stars v2.0** product only, not any newer experimental WFF2 builds. Updated 4 December 2026.
 
@@ -18,7 +18,7 @@ The existing Lunar Halo Motion 60 Stars v2.0 product ZIP was verified against an
 
 ### Compatibility
 
-The verified target is **Samsung Galaxy Watch 7 running Wear OS 6**. Other watches and Wear OS versions are **not guaranteed**. This is a **manual ADB sideload**, not a one-tap Google Play Store installation.
+Requires **Wear OS 6 (API 36) or a compatible later system**. Tested on **Samsung Galaxy Watch 7 running Wear OS 6**; other models and later versions have not been individually verified. This is a **manual ADB sideload**, not a one-tap Google Play Store installation.
 
 ### Optional free Windows guided installer
 
@@ -76,13 +76,13 @@ Official references: [Google — Debug Wear OS over Wi-Fi](https://developer.and
 
 ---
 
-## العربي — تثبيت Lunar Halo Motion على Galaxy Watch 7 بنظام Wear OS 6
+## العربي — تثبيت Lunar Halo Motion على ساعات Wear OS 6
 
 **ده دليل مجاني للتثبيت فقط، مش تحميل لملف APK مدفوع.** الدليل خاص بنسخة **Lunar Halo Motion v2.0** الموجودة بالفعل على Payhip، وليس نسخ الواجهات الجديدة التي ما زالت تحت الاختبار.
 
 ### المنتج والتوافق
 
-ملف ZIP القديم اتراجع من مكتبة مشتري على Payhip بتاريخ **21 نوفمبر 2026**، وكان فيه ملف APK ودليل EN/AR وترخيص الخط. التثبيت مُختبر للـ**Galaxy Watch 7 بنظام Wear OS 6**؛ مش مضمون لباقي الإصدارات. **التثبيت يدوي بـADB**، ومش عن طريق ضغطة واحدة من Google Play.
+ملف ZIP القديم اتراجع من مكتبة مشتري على Payhip بتاريخ **21 نوفمبر 2026**، وكان فيه ملف APK ودليل EN/AR وترخيص الخط. تتطلب الواجهة **Wear OS 6 (API 36) أو إصدارًا أحدث متوافقًا**. تم اختبارها على **Galaxy Watch 7 بنظام Wear OS 6**؛ ولم يتم التحقق من الطرازات الأخرى أو الإصدارات الأحدث بشكل منفرد. **التثبيت يدوي بـADB**، ومش عن طريق ضغطة واحدة من Google Play.
 
 ### مساعد تثبيت ويندوز مجاني (اختياري)
 
