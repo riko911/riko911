@@ -8,16 +8,16 @@
 
 ## Galaxy Watch7 — six installable watch faces for sale
 
-New independent Wear OS collection, available now as separate digital downloads. Each purchase includes a signed APK and installation guide inside a ZIP. **Manual installation from a computer using Wireless Debugging (ADB) is required.** The designs were displayed on Galaxy Watch7; the retail APKs were validated and tested in a Wear OS 6 emulator. Not for Huawei, Tizen or Apple Watch.
+New independent Wear OS collection, available now as separate digital downloads on Gumroad and Payhip. Each purchase includes a signed APK and installation guide inside a ZIP. **Manual installation from a computer using Wireless Debugging (ADB) is required.** The designs were displayed on Galaxy Watch7; the retail APKs were validated and tested in a Wear OS 6 emulator. Not for Huawei, Tizen or Apple Watch.
 
-| Watch face | USD | Buy |
-|---|---:|---|
-| Classic Workshop | $3.99 | [Gumroad](https://ashrafian834.gumroad.com/l/xchhi) |
-| Event Horizon | $3.99 | [Gumroad](https://ashrafian834.gumroad.com/l/atfwhj) |
-| Frostwork | $3.99 | [Gumroad](https://ashrafian834.gumroad.com/l/lvhvr) |
-| Copper Comet | $2.99 | [Gumroad](https://ashrafian834.gumroad.com/l/vuojg) |
-| Nebula Run | $2.99 | [Gumroad](https://ashrafian834.gumroad.com/l/mkowqu) |
-| Midnight Mist | $2.99 | [Gumroad](https://ashrafian834.gumroad.com/l/cnrok) |
+| Watch face | USD | Gumroad | Payhip |
+|---|---:|---|---|
+| Classic Workshop | $3.99 | [Gumroad](https://ashrafian834.gumroad.com/l/xchhi) | [Payhip](https://payhip.com/b/5UGKD) |
+| Event Horizon | $3.99 | [Gumroad](https://ashrafian834.gumroad.com/l/atfwhj) | [Payhip](https://payhip.com/b/I6eL1) |
+| Frostwork | $3.99 | [Gumroad](https://ashrafian834.gumroad.com/l/lvhvr) | [Payhip](https://payhip.com/b/O51fG) |
+| Copper Comet | $2.99 | [Gumroad](https://ashrafian834.gumroad.com/l/vuojg) | [Payhip](https://payhip.com/b/FXE58) |
+| Nebula Run | $2.99 | [Gumroad](https://ashrafian834.gumroad.com/l/mkowqu) | [Payhip](https://payhip.com/b/AoSCB) |
+| Midnight Mist | $2.99 | [Gumroad](https://ashrafian834.gumroad.com/l/cnrok) | [Payhip](https://payhip.com/b/ouAra) |
 
 **بالعربي:** ست واجهات جديدة قابلة للتثبيت على Galaxy Watch7، كل واحدة تباع منفصلة وتشمل ملف APK ودليل تثبيت. التثبيت يدوي عن طريق الكمبيوتر، مش من Google Play. الواجهات القديمة والباقات البصرية الموجودة تحت منفصلة عن المجموعة الجديدة.
 
