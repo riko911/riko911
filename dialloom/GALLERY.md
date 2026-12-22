@@ -21,6 +21,14 @@ New independent Wear OS collection, available now as separate digital downloads 
 
 **بالعربي:** ست واجهات جديدة قابلة للتثبيت على Galaxy Watch7، كل واحدة تباع منفصلة وتشمل ملف APK ودليل تثبيت. التثبيت يدوي عن طريق الكمبيوتر، مش من Google Play. الواجهات القديمة والباقات البصرية الموجودة تحت منفصلة عن المجموعة الجديدة.
 
+### See Event Horizon in motion
+
+[Watch the 10-second animation on Facebook](https://facebook.com/reel/1067433339710742) · [Watch on Telegram](https://t.me/DialLoomWatchFaces/25)
+
+The video shows the current Wear OS 6 emulator capture: light threads draw into the black hole on wake, then the ring continues glowing while the screen remains on. **$3.99**, signed APK and installation guide included. Manual installation from a computer via ADB.
+
+[Buy on Payhip](https://payhip.com/b/I6eL1?utm_source=github&utm_medium=gallery&utm_campaign=event_horizon_r6) · [Buy on Gumroad](https://ashrafian834.gumroad.com/l/atfwhj?utm_source=github&utm_medium=gallery&utm_campaign=event_horizon_r6)
+
 ## Earlier visual previews
 
 ## Lunar Halo
