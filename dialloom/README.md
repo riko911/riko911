@@ -2,12 +2,13 @@
 
 **Galaxy Watch-inspired visual concepts, cosmic motion and neon dials.**
 
-Explore seven original design previews from DialLoom Studio. You can request a **custom visual watch-face concept** or browse the existing Lunar Halo product page. This is an independent creative portfolio, not an official Samsung or Google storefront.
+Explore seven original design previews from DialLoom Studio. You can buy five new installable Galaxy Watch7 faces, request a **custom visual watch-face concept**, or browse the existing Lunar Halo product page. This is an independent creative portfolio, not an official Samsung or Google storefront.
 
 ## Start here
 
 | What you're looking for | Link |
 |---|---|
+| **Five new installable Galaxy Watch7 faces** | [Buy the new collection individually ($2.99–$3.99)](GALLERY.md#galaxy-watch7--five-installable-watch-faces-for-sale) |
 | **Which custom artwork package is right for me?** | [**EN/AR guide: prices, brief and ordering**](CUSTOM_WATCH_FACE_DESIGN.md) |
 | **Custom design request** — 1 / 3 / 5 visual concepts | [See the design packages on Payhip](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=portfolio&utm_campaign=dialloom_growth_dec2026) |
 | **Alternative custom-design commissions** | [View the three existing Ko-fi commission options](https://ko-fi.com/dialloomstudio/commissions) |
@@ -32,9 +33,9 @@ The *custom visual-design package* is a design/artwork service: it **does not in
 
 [**Watch the published 9-second Lunar Halo Reel on Facebook**](https://facebook.com/reel/1078425338547987) · [Local original MP4](https://github.com/riko911/riko911/blob/main/dialloom/videos/lunar-halo-custom-visual-design-9s.mp4)
 
-This is a real animation preview of the previously released Lunar Halo design, **not** proof that the six newer preview APKs are available. Sales, prices, and delivery are handled by the linked Payhip / Ko-fi listings.
+This is a real animation preview of the previously released Lunar Halo design. The five new Galaxy Watch7 downloads are available separately through the gallery’s Gumroad links; the older design services and Lunar Halo listing remain separate.
 
-**بالفيديو:** [شاهد الحركة الأصلية للواجهة على فيسبوك](https://facebook.com/reel/1078425338547987). أحدث الواجهات لسه معاينات مش نسخ APK معتمدة للبيع.
+**بالفيديو:** [شاهد الحركة الأصلية للواجهة على فيسبوك](https://facebook.com/reel/1078425338547987). الخمس واجهات الجديدة متاحة للشراء بشكل منفصل من روابط Gumroad في المعرض؛ الفيديو يخص Lunar Halo فقط.
 
 ## Original on-watch motion video
 
@@ -56,11 +57,11 @@ This video uses an actual captured moving watch-face design. It demonstrates the
 
 [**Open the seven-design image album**](https://t.me/DialLoomWatchFaces/10).
 
-The **six newest watch-face builds and newest QA variants are previews, not currently approved retail APK downloads**. Their exact production releases and compatibility remain subject to runtime and hardware testing.
+The earlier visual previews and internal QA variants are not the new retail downloads. [Five released Galaxy Watch7 designs with installation details](GALLERY.md#galaxy-watch7--five-installable-watch-faces-for-sale) are sold separately on Gumroad.
 
 ## For editors, reviewers and Wear OS communities
 
-[**Press / creator showcase kit**](PRESS_KIT.md) — seven real design images, the publicly published 9-second Reel, a factual product-status checklist, and bilingual independent installation references. Editorial inquiries are welcome; there are **no newly released WFF2 APK claims**.
+[**Press / creator showcase kit**](PRESS_KIT.md) — seven real design images, the publicly published 9-second Reel, a factual product-status checklist, and bilingual independent installation references. Editorial inquiries are welcome; the historical press kit describes the earlier collection rather than the five new retail products.
 
 ## Are you a creator, reviewer or watch-face fan?
 
@@ -70,6 +71,7 @@ We welcome design feedback and legitimate editorial/review inquiries. Pick your 
 
 **DialLoom Studio** — تصميمات بصرية مخصصة لواجهات ساعات Galaxy Watch وWear OS. عندنا سبع معاينات تقدر تشوفهم مجاناً، وباقات تصميم بصري حسب الطلب. **الباقات البصرية مش APK قابل للتثبيت**. منتج Lunar Halo Motion القديم معروض بشكل منفصل، ودليل تثبيته بالعربي والإنجليزي متاح مجاناً.
 
+- [شراء الواجهات الخمس الجديدة لـ Galaxy Watch7](GALLERY.md#galaxy-watch7--five-installable-watch-faces-for-sale)
 - [المعرض — صور الواجهات السبع](https://t.me/DialLoomWatchFaces/10)
 - [البوت — DialLoom Studio](https://t.me/DialLoomStudioBot?start=faces)
 - [باقات تصميم واجهة مخصصة](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=portfolio&utm_campaign=dialloom_growth_dec2026)
