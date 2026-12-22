@@ -6,6 +6,22 @@
 
 [Custom visual-design packages on Payhip](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=gallery&utm_campaign=dialloom_7_real_previews) · [Alternative Ko-fi commissions](https://ko-fi.com/dialloomstudio/commissions) · [Telegram gallery and bot](https://t.me/DialLoomStudioBot?start=faces)
 
+## Galaxy Watch7 — five installable watch faces for sale
+
+New independent Wear OS collection, available now as separate digital downloads. Each purchase includes a signed APK and installation guide inside a ZIP. **Manual installation from a computer using Wireless Debugging (ADB) is required.** The designs were displayed on Galaxy Watch7; the retail APKs were validated and tested in a Wear OS 6 emulator. Not for Huawei, Tizen or Apple Watch.
+
+| Watch face | USD | Buy |
+|---|---:|---|
+| Classic Workshop | $3.99 | [Gumroad](https://ashrafian834.gumroad.com/l/xchhi) |
+| Event Horizon | $3.99 | [Gumroad](https://ashrafian834.gumroad.com/l/atfwhj) |
+| Frostwork | $3.99 | [Gumroad](https://ashrafian834.gumroad.com/l/lvhvr) |
+| Copper Comet | $2.99 | [Gumroad](https://ashrafian834.gumroad.com/l/vuojg) |
+| Nebula Run | $2.99 | [Gumroad](https://ashrafian834.gumroad.com/l/mkowqu) |
+
+**بالعربي:** خمس واجهات جديدة قابلة للتثبيت على Galaxy Watch7، كل واحدة تباع منفصلة وتشمل ملف APK ودليل تثبيت. التثبيت يدوي عن طريق الكمبيوتر، مش من Google Play. الواجهات القديمة والباقات البصرية الموجودة تحت منفصلة عن المجموعة الجديدة.
+
+## Earlier visual previews
+
 ## Lunar Halo
 
 ![Lunar Halo original watch face visual preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/lunar-halo.webp)
@@ -66,9 +82,9 @@ Custom artwork/concept packs: 1 concept US$9.99, 3 concepts US$25, 5 concepts US
 
 [Order original **visual-design concepts** on Payhip](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=gallery&utm_campaign=dialloom_7_real_previews)
 
-*These custom-design packs provide graphics/artwork, **NOT** an installable APK. The newest seven Watch Face Format 2 production bundles remain under testing and have not been approved for retail.*
+*These custom-design packs provide graphics/artwork, **NOT** an installable APK. The earlier seven visual previews above do not establish availability of their APKs; the five new products are listed separately above.*
 
-*باقة التصميم عبارة عن رسومات وأفكار فقط، **مش APK**. والنسخ الجديدة من واجهات الساعة لسه في اختبارات الإصدار.*
+*باقة التصميم عبارة عن رسومات وأفكار فقط، **مش APK**. أما الواجهات الخمس الجديدة المتاحة للبيع فموضحة في القسم المنفصل فوق.*
 
 [**Free English + Arabic Galaxy Watch 7 Wear OS 6 APK installation guide**](guides/lunar-halo-wear-os-6-galaxy-watch7-installation.md) · [Lunar Halo Motion v2.0 existing separate download listing](https://payhip.com/b/VFvjN) · [Free English/Arabic installation guide](https://t.me/DialLoomWatchFaces/19) · [Back to the overview](README.md)
 
