@@ -1,10 +1,22 @@
-# DialLoom Studio — Seven Original Watch Face Design Previews
+# DialLoom Studio — Complete Watch Face Gallery (13 Designs)
 
-**All 7 preview images below are sourced from DialLoom's owner-approved local gallery files, optimized for fast loading and hosted in the existing user-owned public GitHub repository.** They show artwork and earlier QA captures; they do **not** prove the latest APKs are published or ready for sale.
+**Complete collection: 13 watch faces — 7 with purchase listings and 6 earlier design previews.** The original seven preview images below are from DialLoom's approved gallery files. Only explicitly linked product listings establish purchase availability; a preview is not an installable download.
 
-**السبع صور أصلية من المعرض المعتمد للمشروع.** الصور للعرض فقط، ومش معناها إن أحدث نسخ الـAPK جاهزة للتثبيت أو البيع.
+**المعرض الكامل: 13 واجهة — 7 لها روابط شراء و6 للتصميم والمعاينة فقط.** الصور الأصلية موجودة أسفل الصفحة. وجود صورة للواجهة مش معناه إن ملف APK متاح للشراء.
 
 [Custom visual-design packages on Payhip](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=gallery&utm_campaign=dialloom_7_real_previews) · [Alternative Ko-fi commissions](https://ko-fi.com/dialloomstudio/commissions) · [Telegram gallery and bot](https://t.me/DialLoomStudioBot?start=faces)
+
+## All 13 watch faces at a glance
+
+| Available to purchase (7) | Earlier visual previews (6, not listed for sale) |
+|---|---|
+| [Classic Workshop](#galaxy-watch7--six-installable-watch-faces-for-sale) | [Celestial Gold](#celestial-gold) |
+| [Event Horizon](#see-event-horizon-in-motion) | [Earth Arc Blue](#earth-arc-blue) |
+| [Frostwork](#galaxy-watch7--six-installable-watch-faces-for-sale) | [Earth Horizon](#earth-horizon) |
+| [Copper Comet](#galaxy-watch7--six-installable-watch-faces-for-sale) | [Earth Night White](#earth-night-white) |
+| [Nebula Run](#galaxy-watch7--six-installable-watch-faces-for-sale) | [Neon Doodle](#neon-doodle) |
+| [Midnight Mist](#galaxy-watch7--six-installable-watch-faces-for-sale) | [Neon Headset](#neon-headset) |
+| [Lunar Halo Motion v2.0](#lunar-halo) | |
 
 ## Galaxy Watch7 — six installable watch faces for sale
 
@@ -29,13 +41,21 @@ The video shows the current Wear OS 6 emulator capture: light threads draw into 
 
 [Buy on Payhip](https://payhip.com/b/I6eL1?utm_source=github&utm_medium=gallery&utm_campaign=event_horizon_r6) · [Buy on Gumroad](https://ashrafian834.gumroad.com/l/atfwhj?utm_source=github&utm_medium=gallery&utm_campaign=event_horizon_r6)
 
-## Earlier visual previews
+## Earlier collection — Lunar Halo for sale plus six visual previews
+
+The following seven original design images include **Lunar Halo**, which has its own separate download listing, and **six earlier designs for exhibition only**. — المجموعة السابقة: Lunar Halo متاح للشراء، والواجهات الست الأخرى للعرض فقط.
 
 ## Lunar Halo
 
 ![Lunar Halo original watch face visual preview](https://raw.githubusercontent.com/riko911/riko911/main/dialloom/images/lunar-halo.webp)
 
 Moon halo and stars — original on-watch clean design preview — هالة القمر والنجوم
+
+**Available separately:** [Lunar Halo Motion v2.0 on Payhip](https://payhip.com/b/VFvjN) · [English/Arabic installation guide](guides/lunar-halo-wear-os-6-galaxy-watch7-installation.md).
+
+## Six earlier designs — exhibition only
+
+No current installable download or purchase listing has been confirmed for these six designs.
 
 ## Earth Night White
 
@@ -91,9 +111,9 @@ Custom artwork/concept packs: 1 concept US$9.99, 3 concepts US$25, 5 concepts US
 
 [Order original **visual-design concepts** on Payhip](https://payhip.com/b/ySkRq?utm_source=github&utm_medium=gallery&utm_campaign=dialloom_7_real_previews)
 
-*These custom-design packs provide graphics/artwork, **NOT** an installable APK. The earlier seven visual previews above do not establish availability of their APKs; the six new products are listed separately above.*
+*These custom-design packs provide graphics/artwork, **NOT** an installable APK. The six earlier exhibition designs are not offered as installable downloads here; Lunar Halo and the six new products have separate purchase listings above.*
 
-*باقة التصميم عبارة عن رسومات وأفكار فقط، **مش APK**. أما الواجهات الست الجديدة المتاحة للبيع فموضحة في القسم المنفصل فوق.*
+*باقة التصميم عبارة عن رسومات وأفكار فقط، **مش APK**. الواجهات الست الجديدة وLunar Halo لها روابط شراء منفصلة فوق.*
 
 [**Free English + Arabic Galaxy Watch 7 Wear OS 6 APK installation guide**](guides/lunar-halo-wear-os-6-galaxy-watch7-installation.md) · [Lunar Halo Motion v2.0 existing separate download listing](https://payhip.com/b/VFvjN) · [Free English/Arabic installation guide](https://t.me/DialLoomWatchFaces/19) · [Back to the overview](README.md)
 
